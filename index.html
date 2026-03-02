@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心情日记</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>我的心情日记</h1>
+    </div>
+
+    <div class="container">
+        <div class="mood-box">
+            <p>点击下面的按钮记录今天的心情：</p>
+            <button onclick="saveMood('开心')">😄 开心</button>
+            <button onclick="saveMood('难过')">😢 难过</button>
+            <button onclick="saveMood('平静')">😐 平静</button>
+            <button onclick="saveMood('生气')">😠 生气</button>
+            <button onclick="saveMood('兴奋')">🤩 兴奋</button>
+        </div>
+
+        <div class="log-box">
+            <h3>历史记录：</h3>
+            <ul id="log"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
